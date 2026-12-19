@@ -34,3 +34,9 @@ func TestStoreIdentityIsUnchanged(t *testing.T) {
 		t.Errorf("store = %+v", frescatto.Store)
 	}
 }
+
+func TestDeliveryWindowsUseBrasiliaTime(t *testing.T) {
+	if !frescatto.Store.Quirks.Has(store.DeliveryWindowsBRT) {
+		t.Error("zero-offset delivery windows already contain Brasília hours")
+	}
+}

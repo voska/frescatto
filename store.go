@@ -28,7 +28,7 @@ var Store = store.Store{
 	Name:        "frescatto",
 	DisplayName: "Frescatto",
 	BaseURL:     "https://www.frescatto.com",
-	Quirks:      store.GatewayCallback,
+	Quirks:      store.GatewayCallback | store.DeliveryWindowsBRT,
 
 	// Persisted-query hashes for vtex.wish-list, which backs the heart
 	// icons and /account/#/wishlist. There is no hash-free way to reach
