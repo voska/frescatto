@@ -45,9 +45,9 @@ frescatto checkout --window 0            # preview — places nothing
 frescatto checkout --window 0 --confirm  # actually orders
 ```
 
-`delivery windows` and `delivery simulate` show Brasília time on any host.
-JSON `start` and `end` include the `-03:00` offset. Use the times as shown
-when choosing a delivery window.
+`delivery windows` and `delivery simulate` treat zero-offset delivery hours
+as Brasília time on any host. JSON `start` and `end` use `-03:00` for those
+hours and preserve any explicit nonzero offset supplied by the store.
 
 `checkout` never places an order without `--confirm`. Every mutating command takes
 `--dry-run`.
